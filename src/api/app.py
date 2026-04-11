@@ -69,6 +69,38 @@ class HealthResponse(BaseModel):
 
 # ── Endpoints ─────────────────────────────────────────
 
+@app.get("/")
+async def root():
+    """Landing page — brief project description and pointers to other endpoints."""
+    return {
+        "name": "arxiv-rag",
+        "description": (
+            "Production RAG over 5 arXiv papers. Hybrid retrieval "
+            "(FAISS + BM25) → Cohere rerank → GPT-4o-mini with citations."
+        ),
+        "corpus": [
+            "2005.11401 — RAG for Knowledge-Intensive NLP Tasks (Lewis et al.)",
+            "2210.03629 — ReAct: Synergizing Reasoning and Acting (Yao et al.)",
+            "2310.06825 — Mistral 7B",
+            "2312.10997 — Retrieval-Augmented Generation for LLMs: A Survey (Gao et al.)",
+            "2404.10981 — A Survey on RAG Meets LLMs (Huang et al.)",
+        ],
+        "endpoints": {
+            "GET  /health": "Health check + pipeline stats",
+            "POST /query":  "Ask a question, get a cited answer",
+            "GET  /docs":   "Interactive Swagger UI — try queries in the browser",
+            "GET  /redoc":  "ReDoc alternative API docs",
+        },
+        "try_it": (
+            "curl -X POST "
+            "https://ravishing-alignment-production.up.railway.app/query "
+            "-H 'Content-Type: application/json' "
+            "-d '{\"question\":\"What is RAG?\",\"top_k\":5,\"mode\":\"hybrid\"}'"
+        ),
+        "repo": "https://github.com/LovRanRan/arxiv-rag",
+    }
+
+
 @app.post("/query", response_model=QueryResponse)
 async def query(request: QueryRequest):
     """Ask a question and get a cited answer from arXiv papers."""
