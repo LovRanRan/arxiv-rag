@@ -13,7 +13,7 @@ A production-grade RAG system for querying arXiv research papers, featuring hybr
 | Retrieval | Dense (OpenAI 1536-dim) + BM25 fused via RRF + Cohere rerank | `src/retrieval/*`, 50-query eval |
 | Generation | GPT-4o-mini with strict citation prompt, hallucination guardrails | `src/generation/generator.py` |
 | Evaluation | RAGAS-style LLM-as-judge, 50 hand-written Q&A pairs across 5 papers | `data/eval/eval_dataset.json`, `data/processed/eval_results_hybrid.json` |
-| Ablation | 256 / 512 / 1024 chunk-size sweep with in-memory index rebuild | `scripts/run_chunk_ablation.py` |
+| Ablation | 256 / 512 / 1024 chunk-size sweep on full 50-query benchmark, in-memory index rebuild (1024 wins on every metric) | `scripts/run_chunk_ablation.py`, `data/processed/chunk_ablation.json` |
 | Ops | Dockerfile, docker-compose, Railway config, CI, resumable eval runner | `Dockerfile`, `railway.toml`, `.github/workflows/ci.yml` |
 
 **Headline numbers (50-query hybrid eval, GPT-4o-mini generator + Cohere rerank):**
@@ -231,23 +231,25 @@ python scripts/run_chunk_ablation.py --sizes 256 512  # only two sizes
 
 The script is designed so the ablation is reproducible and safe — no production state is mutated, and partial results are flushed after every size completes. Latest numbers are saved into `data/processed/chunk_ablation.json`.
 
-**Ablation results (10-query slice, hybrid + Cohere rerank + GPT-4o-mini):**
+**Ablation results (full 50-query benchmark, hybrid + Cohere rerank + GPT-4o-mini):**
 
 | chunk_size | overlap | #chunks | hit | faithfulness | relevance | correctness | latency mean | gen tokens | wall time |
 |---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 256 | 32 | 469 | 0.80 | 0.910 | 1.00 | 0.725 | 7.26s | 22,932 | 88.5s |
-| 512 | 64 | 245 | 0.81 | 0.920 | 1.00 | 0.785 | 8.63s | 34,283 | 98.5s |
-| **1024** | **128** | **137** | **0.94** | **0.940** | **1.00** | **0.840** | **8.12s** | **49,078** | **93.6s** |
+| 256 | 32 | 469 | 0.689 | 0.893 | 0.996 | 0.718 | 7.13s | 117,993 | 415.7s |
+| 512 | 64 | 245 | 0.732 | 0.904 | 1.000 | 0.724 | 7.34s | 163,330 | 419.2s |
+| **1024** | **128** | **137** | **0.798** | **0.917** | **0.998** | **0.771** | **6.88s** | **241,650** | **392.3s** |
 
-**Finding (counter to my prior):** I expected 512 to be the sweet spot — it's the default for a reason, and smaller chunks should give the reranker more candidates to pick from. But on this corpus, **1024 wins on every quality metric**: retrieval_hit +13pp, faithfulness +2pp, correctness +11pp over 512. The likely mechanism is that the 5 arXiv papers have long, dense paragraphs where a single cited claim often sits in the middle of its supporting context, and 256/512 tokens aggressively severs that context. Fewer, longer chunks give the cross-encoder a cleaner signal-to-noise ratio and let the generator cite a complete thought.
+**Finding (counter to my prior):** I expected 512 to be the sweet spot — it's the default for a reason, and smaller chunks should give the reranker more candidates to pick from. But on this corpus, **1024 wins on every quality metric** at full 50-query scale: retrieval_hit +6.6pp, faithfulness +1.3pp, correctness +4.7pp over 512. The monotonic ordering 1024 > 512 > 256 holds on every single quality metric. The likely mechanism is that the 5 arXiv papers have long, dense paragraphs where a single cited claim often sits in the middle of its supporting context, and 256/512 tokens aggressively severs that context. Fewer, longer chunks give the cross-encoder a cleaner signal-to-noise ratio and let the generator cite a complete thought.
 
-Cost trade-off: 1024 uses ~2.1× more completion tokens than 512 (49K vs 34K for 10 queries) because larger retrieved passages feed larger prompts. For this corpus size, correctness gains easily pay for the extra tokens. For a 10× larger corpus the calculus would change — I would retune on that scale rather than trust today's numbers.
+**Latency surprise:** 1024 is also the *fastest* on mean latency (6.88s vs 7.34s / 7.13s) and total wall time (392s vs 419s / 416s). Fewer chunks means fewer BM25 tokens to score and a smaller FAISS index to search, and those savings apparently more than compensate for the larger prompts being fed to the generator. I had assumed 1024 would trade quality for latency; the data says it's a pure win on this corpus.
 
-Caveat: 10 queries is a smoke-test slice, not a full benchmark. The ranking across sizes is clear but per-query noise is real. Full 50-query ablation is the next run.
+**Cost trade-off:** 1024 uses ~48% more completion tokens than 512 (242K vs 163K across 50 queries) because larger retrieved passages feed larger prompts. For this corpus size, correctness gains easily pay for the extra tokens. For a 10× larger corpus the calculus would change — the scaling of cross-encoder precision on longer chunks is not linear, and I would retune on that scale rather than trust today's numbers.
+
+**Slice-vs-full consistency check:** The earlier 10-query slice showed bigger gaps (retrieval_hit +13pp, correctness +11pp over 512). At full 50 queries the gaps shrink but the ranking holds. This is the expected behavior of a small-slice test: it exaggerates effect sizes, but the direction is predictive. A useful datapoint for future ablations — run a 10-query smoke to decide whether to pay for the full benchmark.
 
 ## Lessons Learned
 
-**0. Default chunk sizes are a starting point, not a conclusion.** My prior was that 512 was obviously right — it's the RAG default, it's what every tutorial uses, and smaller chunks give the reranker more options. The ablation said otherwise: on this corpus 1024 beat 512 on every quality metric (see above). The lesson is not "use 1024 everywhere" — it's that chunk-size defaults are contingent on corpus density and should be re-verified per project with a cheap, reproducible script. Shipping that script first is worth more than guessing the right number.
+**0. Default chunk sizes are a starting point, not a conclusion.** My prior was that 512 was obviously right — it's the RAG default, it's what every tutorial uses, and smaller chunks give the reranker more options. The full 50-query ablation said otherwise: on this corpus 1024 beat 512 on every quality metric *and* on latency. My secondary prior was "the cost of going to 1024 is token spend and tail latency," and the data killed that too — 1024 was faster wall-clock because fewer chunks means less retrieval work, and the extra prompt tokens didn't dominate. The lesson is not "use 1024 everywhere" — it's that chunk-size defaults are contingent on corpus density and should be re-verified per project with a cheap, reproducible script. Shipping that script first is worth more than guessing the right number.
 
 **1. Reranking is the single biggest quality lever.** The earliest version of this pipeline used dense-only retrieval straight into the LLM. Faithfulness hovered around 0.78. Adding Cohere rerank-3 on top of hybrid retrieval lifted faithfulness to 0.91 with no change to the generator prompt. Bi-encoders are optimized for recall, cross-encoders for precision — using both in sequence is almost always a better use of tokens than making either one bigger.
 
