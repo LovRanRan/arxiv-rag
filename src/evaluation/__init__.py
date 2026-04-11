@@ -1,3 +1,3 @@
-from .eval_harness import EvalHarness, EVAL_DATASET
+from .eval_harness import EvalHarness, load_eval_dataset
 
-__all__ = ["EvalHarness", "EVAL_DATASET"]
+__all__ = ["EvalHarness", "load_eval_dataset"]

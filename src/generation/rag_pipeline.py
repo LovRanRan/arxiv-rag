@@ -83,6 +83,7 @@ class RAGPipeline:
             "sources": generation["sources"],
             "retrieval_count": len(retrieval_results),
             "reranked_count": len(reranked_results),
+            "reranked_results": reranked_results,
             "model": generation["model"],
             "usage": generation["usage"],
         }

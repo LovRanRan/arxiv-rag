@@ -1,0 +1,44 @@
+{
+  "runs": [
+    {
+      "chunk_size": 256,
+      "overlap": 32,
+      "num_chunks": 469,
+      "num_queries": 10,
+      "retrieval_hit": 0.8017,
+      "faithfulness": 0.91,
+      "answer_relevance": 1.0,
+      "answer_correctness": 0.725,
+      "latency_mean_s": 7.264,
+      "total_tokens": 22932,
+      "wall_time_s": 88.5
+    },
+    {
+      "chunk_size": 512,
+      "overlap": 64,
+      "num_chunks": 245,
+      "num_queries": 10,
+      "retrieval_hit": 0.81,
+      "faithfulness": 0.92,
+      "answer_relevance": 1.0,
+      "answer_correctness": 0.785,
+      "latency_mean_s": 8.626,
+      "total_tokens": 34283,
+      "wall_time_s": 98.5
+    },
+    {
+      "chunk_size": 1024,
+      "overlap": 128,
+      "num_chunks": 137,
+      "num_queries": 10,
+      "retrieval_hit": 0.935,
+      "faithfulness": 0.94,
+      "answer_relevance": 1.0,
+      "answer_correctness": 0.84,
+      "latency_mean_s": 8.115,
+      "total_tokens": 49078,
+      "wall_time_s": 93.6
+    }
+  ],
+  "dataset_size": 10
+}

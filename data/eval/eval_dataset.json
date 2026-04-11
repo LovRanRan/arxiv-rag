@@ -1,0 +1,362 @@
+{
+  "description": "50-query evaluation dataset for arxiv-rag, grounded in the 5 papers in data/raw/",
+  "papers": [
+    {"id": "2005.11401", "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks", "authors": "Lewis et al."},
+    {"id": "2210.03629", "title": "ReAct: Synergizing Reasoning and Acting in Language Models", "authors": "Yao et al."},
+    {"id": "2310.06825", "title": "Mistral 7B", "authors": "Jiang et al."},
+    {"id": "2312.10997", "title": "Retrieval-Augmented Generation for Large Language Models: A Survey", "authors": "Gao et al."},
+    {"id": "2404.10981", "title": "A Survey on Retrieval-Augmented Text Generation for Large Language Models", "authors": "Huang et al."}
+  ],
+  "queries": [
+    {
+      "id": 1,
+      "paper": "2005.11401",
+      "question": "What is Retrieval-Augmented Generation (RAG)?",
+      "ground_truth": "RAG is a model that combines pre-trained parametric memory (a seq2seq transformer) with non-parametric memory (a dense vector index of Wikipedia) accessed via a neural retriever, to generate responses grounded in retrieved documents.",
+      "expected_keywords": ["parametric", "non-parametric", "retriever", "generator", "Wikipedia"]
+    },
+    {
+      "id": 2,
+      "paper": "2005.11401",
+      "question": "What is the difference between RAG-Sequence and RAG-Token?",
+      "ground_truth": "RAG-Sequence uses the same retrieved document to generate the entire output sequence, while RAG-Token allows a different latent document to be selected for each target token, enabling the model to draw from multiple documents within a single answer.",
+      "expected_keywords": ["sequence", "token", "marginalize", "document"]
+    },
+    {
+      "id": 3,
+      "paper": "2005.11401",
+      "question": "How does the RAG model retrieve relevant documents?",
+      "ground_truth": "RAG uses a Dense Passage Retriever (DPR) with a bi-encoder architecture: a query encoder (BERT) and a document encoder (BERT) produce dense vectors, and the retriever fetches top-k documents via maximum inner product search (MIPS) over a precomputed FAISS index of Wikipedia passages.",
+      "expected_keywords": ["DPR", "bi-encoder", "MIPS", "FAISS", "BERT"]
+    },
+    {
+      "id": 4,
+      "paper": "2005.11401",
+      "question": "What generator does the RAG model use?",
+      "ground_truth": "RAG uses BART-large, a pre-trained seq2seq transformer, as its generator. The generator conditions on both the input query and the retrieved document(s) to produce the output text.",
+      "expected_keywords": ["BART", "seq2seq", "generator"]
+    },
+    {
+      "id": 5,
+      "paper": "2005.11401",
+      "question": "On what tasks was RAG evaluated?",
+      "ground_truth": "RAG was evaluated on open-domain question answering (Natural Questions, TriviaQA, WebQuestions, CuratedTrec), abstractive question answering (MS MARCO), Jeopardy question generation, and fact verification (FEVER).",
+      "expected_keywords": ["Natural Questions", "TriviaQA", "FEVER", "Jeopardy", "MS MARCO"]
+    },
+    {
+      "id": 6,
+      "paper": "2005.11401",
+      "question": "Why does RAG outperform a pure parametric model on knowledge-intensive tasks?",
+      "ground_truth": "RAG outperforms parametric-only models because it can access and manipulate up-to-date factual knowledge stored in a non-parametric index, which parametric models cannot easily update or precisely recall. This reduces hallucination and improves factual accuracy on knowledge-intensive tasks.",
+      "expected_keywords": ["knowledge", "hallucination", "non-parametric", "factual"]
+    },
+    {
+      "id": 7,
+      "paper": "2005.11401",
+      "question": "How is RAG trained end-to-end?",
+      "ground_truth": "RAG is trained end-to-end by marginalizing over retrieved documents as a latent variable. The retriever query encoder and the BART generator are fine-tuned jointly using a negative log-likelihood loss, while the document encoder is kept fixed to avoid having to re-index the corpus during training.",
+      "expected_keywords": ["end-to-end", "marginalize", "latent", "fine-tune"]
+    },
+    {
+      "id": 8,
+      "paper": "2005.11401",
+      "question": "What corpus is used as the non-parametric memory in RAG?",
+      "ground_truth": "The non-parametric memory is a dense vector index of the December 2018 Wikipedia dump, split into 100-word chunks, producing about 21 million passages that are encoded with the document encoder of DPR.",
+      "expected_keywords": ["Wikipedia", "100-word", "passages", "index"]
+    },
+    {
+      "id": 9,
+      "paper": "2210.03629",
+      "question": "What is the ReAct framework?",
+      "ground_truth": "ReAct is a prompting framework that synergizes reasoning and acting in large language models. It prompts the LLM to generate both verbal reasoning traces (thoughts) and task-specific actions in an interleaved manner, so the model can plan, track progress, and adjust its approach dynamically using external tools.",
+      "expected_keywords": ["reasoning", "acting", "thought", "action", "interleaved"]
+    },
+    {
+      "id": 10,
+      "paper": "2210.03629",
+      "question": "How does ReAct differ from chain-of-thought prompting?",
+      "ground_truth": "Chain-of-thought relies only on the model's internal reasoning and parametric knowledge, making it prone to hallucinated facts and error propagation. ReAct interleaves reasoning with actions (like search) that retrieve external information, grounding the reasoning in real observations and reducing hallucination.",
+      "expected_keywords": ["chain-of-thought", "hallucination", "external", "observation"]
+    },
+    {
+      "id": 11,
+      "paper": "2210.03629",
+      "question": "On what benchmarks was ReAct evaluated?",
+      "ground_truth": "ReAct was evaluated on knowledge-intensive reasoning benchmarks HotpotQA and FEVER (using a Wikipedia API tool), and on decision-making benchmarks ALFWorld (text-based household tasks) and WebShop (web navigation shopping tasks).",
+      "expected_keywords": ["HotpotQA", "FEVER", "ALFWorld", "WebShop"]
+    },
+    {
+      "id": 12,
+      "paper": "2210.03629",
+      "question": "What action space does ReAct use for HotpotQA and FEVER?",
+      "ground_truth": "ReAct uses a simple Wikipedia API action space consisting of three actions: search[entity] to find a Wikipedia page, lookup[string] to find a specific string within the current page, and finish[answer] to submit the final answer.",
+      "expected_keywords": ["search", "lookup", "finish", "Wikipedia API"]
+    },
+    {
+      "id": 13,
+      "paper": "2210.03629",
+      "question": "What failure mode does ReAct have and how is it mitigated?",
+      "ground_truth": "ReAct can suffer from repetitive, non-informative thought-action loops and from retrieving unhelpful information. The paper mitigates this by combining ReAct with chain-of-thought self-consistency (ReAct → CoT-SC and CoT-SC → ReAct) so that the model falls back to parametric reasoning when retrieval fails and vice versa.",
+      "expected_keywords": ["CoT-SC", "self-consistency", "fallback", "loop"]
+    },
+    {
+      "id": 14,
+      "paper": "2210.03629",
+      "question": "Why is ReAct considered more interpretable than pure action models?",
+      "ground_truth": "ReAct exposes the model's reasoning trace alongside its actions, so a human can inspect why the agent chose each action. This makes its decision process transparent and debuggable, unlike pure action-prediction models that only output actions without any explicit rationale.",
+      "expected_keywords": ["interpretable", "trace", "transparent", "human"]
+    },
+    {
+      "id": 15,
+      "paper": "2210.03629",
+      "question": "How does finetuning affect ReAct's performance?",
+      "ground_truth": "Finetuning a smaller model (PaLM-8B) on ReAct-style reasoning-action trajectories outperforms much larger prompted models on HotpotQA and Fever. The paper reports that a finetuned PaLM-8B with ReAct outperforms all prompting methods of PaLM-62B.",
+      "expected_keywords": ["finetune", "PaLM", "smaller", "outperform"]
+    },
+    {
+      "id": 16,
+      "paper": "2210.03629",
+      "question": "What is an example of a ReAct action-observation cycle?",
+      "ground_truth": "A ReAct cycle alternates Thought, Action, and Observation. For example: Thought: 'I need to find out X.' Action: search[X]. Observation: '... information about X ...'. The model then generates a new Thought that uses the observation to decide the next action, continuing until finish[answer] is produced.",
+      "expected_keywords": ["Thought", "Action", "Observation", "cycle"]
+    },
+    {
+      "id": 17,
+      "paper": "2310.06825",
+      "question": "What is Mistral 7B?",
+      "ground_truth": "Mistral 7B is a 7-billion-parameter open-weights language model engineered for high performance and efficiency. It outperforms the best open 13B model (Llama 2 13B) across all evaluated benchmarks and the best released 34B model (Llama 1 34B) in reasoning, mathematics, and code generation tasks.",
+      "expected_keywords": ["7 billion", "Llama 2", "open", "efficient"]
+    },
+    {
+      "id": 18,
+      "paper": "2310.06825",
+      "question": "What attention mechanism does Mistral 7B use?",
+      "ground_truth": "Mistral 7B uses grouped-query attention (GQA) for faster inference and sliding window attention (SWA) to handle longer sequences efficiently at a reduced inference cost. SWA attends to a fixed window of previous tokens, allowing information to propagate across layers beyond the window size.",
+      "expected_keywords": ["grouped-query attention", "GQA", "sliding window", "SWA"]
+    },
+    {
+      "id": 19,
+      "paper": "2310.06825",
+      "question": "What is sliding window attention and why is it useful?",
+      "ground_truth": "Sliding window attention restricts each token to attend only to a fixed window of previous tokens rather than the entire context. This reduces the quadratic cost of attention and, because information propagates across stacked layers, effective receptive fields can cover much longer contexts than the window itself.",
+      "expected_keywords": ["window", "quadratic", "receptive field", "efficient"]
+    },
+    {
+      "id": 20,
+      "paper": "2310.06825",
+      "question": "What is Mistral 7B Instruct?",
+      "ground_truth": "Mistral 7B Instruct is a fine-tuned version of Mistral 7B for instruction following. It is fine-tuned on publicly available instruction datasets and, despite its small size, outperforms all 7B and 13B chat models on human and automated evaluations reported in the paper.",
+      "expected_keywords": ["instruction", "fine-tune", "chat", "outperform"]
+    },
+    {
+      "id": 21,
+      "paper": "2310.06825",
+      "question": "How does Mistral 7B compare to Llama 2 13B?",
+      "ground_truth": "Mistral 7B outperforms Llama 2 13B on all evaluated benchmarks despite having roughly half the parameter count, demonstrating that architectural choices like GQA and sliding window attention, together with training data, matter as much as raw parameter scale.",
+      "expected_keywords": ["Llama 2 13B", "outperform", "benchmark", "parameters"]
+    },
+    {
+      "id": 22,
+      "paper": "2310.06825",
+      "question": "Under what license is Mistral 7B released?",
+      "ground_truth": "Mistral 7B is released under the Apache 2.0 license, a permissive open-source license that allows free commercial and non-commercial use, modification, and redistribution.",
+      "expected_keywords": ["Apache 2.0", "license", "open", "permissive"]
+    },
+    {
+      "id": 23,
+      "paper": "2310.06825",
+      "question": "What tasks are used to evaluate Mistral 7B?",
+      "ground_truth": "Mistral 7B is evaluated on commonsense reasoning, world knowledge, reading comprehension, math, and code benchmarks, including MMLU, HellaSwag, ARC, TriviaQA, MATH, GSM8K, and HumanEval, as well as aggregate measures reported against Llama 1 and Llama 2 baselines.",
+      "expected_keywords": ["MMLU", "HellaSwag", "GSM8K", "HumanEval", "benchmarks"]
+    },
+    {
+      "id": 24,
+      "paper": "2310.06825",
+      "question": "How does Mistral 7B handle long context efficiently?",
+      "ground_truth": "Mistral 7B combines sliding window attention with a rolling buffer cache: because each token only attends to a fixed window of past tokens, the KV cache can be implemented as a rolling buffer of fixed size, cutting memory usage and enabling efficient inference on long sequences.",
+      "expected_keywords": ["rolling buffer", "KV cache", "window", "memory"]
+    },
+    {
+      "id": 25,
+      "paper": "2312.10997",
+      "question": "What are the three paradigms of RAG described in the Gao et al. survey?",
+      "ground_truth": "The survey distinguishes three paradigms: Naive RAG (a straightforward retrieve-then-read pipeline), Advanced RAG (which adds pre-retrieval and post-retrieval optimizations such as query rewriting and reranking), and Modular RAG (which reorganizes the pipeline into interchangeable modules that can be composed flexibly for different tasks).",
+      "expected_keywords": ["Naive RAG", "Advanced RAG", "Modular RAG", "paradigm"]
+    },
+    {
+      "id": 26,
+      "paper": "2312.10997",
+      "question": "What are the main problems with Naive RAG?",
+      "ground_truth": "Naive RAG suffers from low retrieval precision and recall, outdated or misaligned retrieved content, redundancy across retrieved passages, hallucinated answers when context is weak, and poor handling of complex multi-hop queries. It also struggles to dynamically decide when retrieval is needed.",
+      "expected_keywords": ["precision", "recall", "hallucination", "redundancy"]
+    },
+    {
+      "id": 27,
+      "paper": "2312.10997",
+      "question": "What pre-retrieval optimization techniques are discussed?",
+      "ground_truth": "Pre-retrieval optimizations discussed include query rewriting, query expansion, query decomposition, HyDE (hypothetical document embeddings), and routing queries to the most suitable index or retriever. These techniques aim to align user intent with the retrieval corpus before search happens.",
+      "expected_keywords": ["query rewriting", "HyDE", "expansion", "decomposition", "routing"]
+    },
+    {
+      "id": 28,
+      "paper": "2312.10997",
+      "question": "What post-retrieval optimization techniques are discussed?",
+      "ground_truth": "Post-retrieval optimizations include reranking retrieved chunks with cross-encoders, context compression (selecting or summarizing only the relevant parts of a chunk), and filtering out low-relevance chunks before feeding them to the generator. The goal is to boost precision and reduce noise in the LLM context window.",
+      "expected_keywords": ["rerank", "compression", "filter", "precision"]
+    },
+    {
+      "id": 29,
+      "paper": "2312.10997",
+      "question": "How is RAG compared to fine-tuning in the survey?",
+      "ground_truth": "RAG and fine-tuning are presented as complementary approaches: RAG injects external, up-to-date knowledge at inference time without changing model weights, while fine-tuning bakes knowledge and style into the weights. RAG is preferred when knowledge changes frequently or must be verifiable; fine-tuning is preferred for stylistic adaptation and domain-specific behavior.",
+      "expected_keywords": ["fine-tuning", "inference", "weights", "complementary"]
+    },
+    {
+      "id": 30,
+      "paper": "2312.10997",
+      "question": "What evaluation aspects does the survey identify for RAG systems?",
+      "ground_truth": "The survey identifies two main evaluation axes: retrieval quality (context relevance, precision, recall, hit rate, MRR) and generation quality (faithfulness or groundedness, answer relevance, answer correctness, and hallucination rate). It also discusses end-to-end task metrics and robustness to noisy contexts.",
+      "expected_keywords": ["retrieval quality", "generation quality", "faithfulness", "relevance"]
+    },
+    {
+      "id": 31,
+      "paper": "2312.10997",
+      "question": "What is HyDE and how does it help retrieval?",
+      "ground_truth": "HyDE (Hypothetical Document Embeddings) generates a hypothetical answer or document for the user query using an LLM, then embeds that synthetic document and searches the corpus with its vector. This bridges the style/vocabulary gap between short queries and longer documents and often improves recall.",
+      "expected_keywords": ["hypothetical", "embedding", "synthetic", "recall"]
+    },
+    {
+      "id": 32,
+      "paper": "2312.10997",
+      "question": "What role does chunking play in a RAG system?",
+      "ground_truth": "Chunking splits source documents into passages small enough to embed meaningfully but large enough to contain coherent context. Chunk size, overlap, and boundary awareness (respecting sentences, paragraphs, or section headings) directly affect both retrieval quality and the amount of context a generator must consume.",
+      "expected_keywords": ["chunking", "size", "overlap", "context"]
+    },
+    {
+      "id": 33,
+      "paper": "2312.10997",
+      "question": "Why is the Modular RAG paradigm important?",
+      "ground_truth": "Modular RAG is important because it treats retrieval, reranking, routing, memory, and generation as pluggable modules that can be rearranged per task. This flexibility lets practitioners add new capabilities (e.g., iterative retrieval, memory, or tool use) without rewriting the whole pipeline.",
+      "expected_keywords": ["modular", "pluggable", "flexibility", "pipeline"]
+    },
+    {
+      "id": 34,
+      "paper": "2312.10997",
+      "question": "How can retrieval frequency be controlled in RAG systems?",
+      "ground_truth": "Retrieval frequency can be controlled by deciding when and how often the generator queries the index: always retrieve once upfront (single-shot), retrieve iteratively at each generation step, or learn an adaptive policy that retrieves only when the model is uncertain. Adaptive retrieval balances cost against quality.",
+      "expected_keywords": ["frequency", "iterative", "adaptive", "single-shot"]
+    },
+    {
+      "id": 35,
+      "paper": "2312.10997",
+      "question": "What does the survey say about hybrid search?",
+      "ground_truth": "The survey argues that hybrid search combines dense (semantic) and sparse (keyword/BM25) retrieval to cover both paraphrased and exact-term matches. This complementary combination typically improves recall over either method alone and is a common building block of Advanced RAG systems.",
+      "expected_keywords": ["hybrid", "dense", "sparse", "BM25", "recall"]
+    },
+    {
+      "id": 36,
+      "paper": "2312.10997",
+      "question": "What is iterative retrieval in RAG?",
+      "ground_truth": "Iterative retrieval repeatedly queries the index during generation: the model produces a partial answer or sub-question, retrieves new evidence for it, then continues generating. This is particularly useful for multi-hop questions that cannot be answered from a single retrieval step.",
+      "expected_keywords": ["iterative", "multi-hop", "sub-question", "step"]
+    },
+    {
+      "id": 37,
+      "paper": "2404.10981",
+      "question": "What open challenges for RAG does the Huang et al. survey highlight?",
+      "ground_truth": "The survey highlights open challenges including robust evaluation of RAG systems, handling noisy or contradictory retrieved evidence, efficient retrieval at scale, domain adaptation, integration with multimodal knowledge sources, and balancing cost against quality in production deployments.",
+      "expected_keywords": ["evaluation", "noisy", "scale", "cost", "challenge"]
+    },
+    {
+      "id": 38,
+      "paper": "2404.10981",
+      "question": "What evaluation methods are surveyed for RAG systems?",
+      "ground_truth": "The survey covers retrieval metrics (hit rate, MRR, recall@k, nDCG), generation metrics (BLEU, ROUGE, BERTScore, and LLM-as-judge-based faithfulness/answer-relevance), and RAG-specific frameworks like RAGAS. It also discusses human evaluation and end-to-end downstream task metrics.",
+      "expected_keywords": ["hit rate", "MRR", "RAGAS", "LLM-as-judge", "BLEU"]
+    },
+    {
+      "id": 39,
+      "paper": "2404.10981",
+      "question": "According to the survey, what are the main stages of a RAG pipeline?",
+      "ground_truth": "The main stages are: (1) indexing (parse and chunk documents, embed them, and store in a vector or hybrid index), (2) retrieval (fetch the most relevant chunks for a query, often with reranking), and (3) generation (prompt the LLM with the retrieved context to produce a grounded answer).",
+      "expected_keywords": ["indexing", "retrieval", "generation", "pipeline"]
+    },
+    {
+      "id": 40,
+      "paper": "2404.10981",
+      "question": "Why is reranking important in a RAG pipeline?",
+      "ground_truth": "Reranking uses a cross-encoder model to re-score an initial set of retrieved chunks by jointly encoding the query and each document. This captures fine-grained relevance signals that bi-encoder retrieval misses, significantly improving precision at the top-k that is passed to the generator.",
+      "expected_keywords": ["rerank", "cross-encoder", "precision", "top-k"]
+    },
+    {
+      "id": 41,
+      "paper": "2404.10981",
+      "question": "What trade-offs between retrieval precision and recall does the survey discuss?",
+      "ground_truth": "The survey discusses that dense retrieval tends to favor recall at the cost of precision, while sparse methods like BM25 favor precision for exact matches but can miss paraphrases. Hybrid retrieval plus reranking is a common strategy to maximize both, at the cost of additional compute per query.",
+      "expected_keywords": ["precision", "recall", "hybrid", "trade-off"]
+    },
+    {
+      "id": 42,
+      "paper": "2404.10981",
+      "question": "What pre-retrieval strategies are discussed in the Huang et al. survey?",
+      "ground_truth": "Pre-retrieval strategies include query rewriting, expansion, and decomposition, as well as generating supplementary content or explanations contextually related to the query (pseudo-documents / HyDE-style expansion) to bridge the vocabulary gap between short queries and longer document chunks.",
+      "expected_keywords": ["query rewriting", "expansion", "pseudo-document", "HyDE"]
+    },
+    {
+      "id": 43,
+      "paper": "2404.10981",
+      "question": "How does the survey describe the role of embeddings in RAG?",
+      "ground_truth": "Embeddings map both queries and document chunks into a shared dense vector space so that semantic similarity corresponds to geometric proximity. The choice of embedding model (general-purpose vs domain-tuned, dimensionality, training data) directly influences retrieval quality and cost.",
+      "expected_keywords": ["embedding", "vector space", "similarity", "domain"]
+    },
+    {
+      "id": 44,
+      "paper": "2404.10981",
+      "question": "What does the survey say about memory stores and long-term memory in RAG?",
+      "ground_truth": "The survey discusses memory-augmented RAG variants that navigate extensive memory stores to ensure the most relevant information is retrieved per query. These approaches blend short-term context with long-term, persistent memory, and are especially useful for agents and dialog systems.",
+      "expected_keywords": ["memory", "long-term", "agent", "persistent"]
+    },
+    {
+      "id": 45,
+      "paper": "2404.10981",
+      "question": "What is 'modular RAG' as described in the survey?",
+      "ground_truth": "Modular RAG replaces the fixed retrieve-then-read flow with interchangeable modules for retrieval, routing, reranking, memory, and generation. This lets practitioners compose different pipelines for different tasks and makes it easier to add new capabilities such as iterative retrieval or tool use.",
+      "expected_keywords": ["modular", "interchangeable", "routing", "compose"]
+    },
+    {
+      "id": 46,
+      "paper": "cross",
+      "question": "How does hybrid retrieval improve over dense-only retrieval?",
+      "ground_truth": "Hybrid retrieval combines dense vector search (good at semantic similarity) with sparse retrieval like BM25 (good at exact keyword matching). This catches both semantic matches and precise term matches that either method alone would miss, typically improving recall and precision at the top of the list.",
+      "expected_keywords": ["hybrid", "BM25", "dense", "semantic", "keyword"]
+    },
+    {
+      "id": 47,
+      "paper": "cross",
+      "question": "What is the role of reciprocal rank fusion in hybrid retrieval?",
+      "ground_truth": "Reciprocal Rank Fusion (RRF) merges ranked result lists from different retrievers by summing 1 / (k + rank) contributions per document. It combines systems with very different score scales without needing any score normalization, which makes it a common choice for fusing dense and sparse retrieval.",
+      "expected_keywords": ["RRF", "fusion", "rank", "normalization"]
+    },
+    {
+      "id": 48,
+      "paper": "cross",
+      "question": "Why should a RAG system cite its sources?",
+      "ground_truth": "Citing sources lets a user verify the generated answer against the original documents, which increases trust, makes hallucinations detectable, and supports auditability in production use cases such as legal, medical, and research assistants. Both surveys explicitly recommend citation as a best practice.",
+      "expected_keywords": ["citation", "verify", "trust", "hallucination", "audit"]
+    },
+    {
+      "id": 49,
+      "paper": "cross",
+      "question": "What are typical evaluation metrics for a RAG pipeline?",
+      "ground_truth": "Typical metrics split along retrieval and generation. Retrieval uses hit rate, recall@k, MRR, and nDCG. Generation uses faithfulness (groundedness in retrieved context), answer relevance (does it address the question?), and answer correctness (does it match ground truth?). RAGAS bundles these into an automated LLM-as-judge framework.",
+      "expected_keywords": ["hit rate", "MRR", "faithfulness", "relevance", "RAGAS"]
+    },
+    {
+      "id": 50,
+      "paper": "cross",
+      "question": "Why is chunk size an important design choice in a RAG system?",
+      "ground_truth": "Chunk size controls the trade-off between retrieval granularity and context coherence. Small chunks give precise matches but may lose surrounding context and force the generator to stitch many fragments. Large chunks preserve context but dilute relevance and can blow up the LLM input budget. Tuning chunk size (and overlap) is one of the highest-leverage optimizations in RAG.",
+      "expected_keywords": ["chunk", "size", "granularity", "context", "overlap"]
+    }
+  ]
+}

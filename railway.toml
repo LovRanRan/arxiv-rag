@@ -1,0 +1,25 @@
+# Railway deployment config for arxiv-rag
+#
+# Deploys the FastAPI backend (src/api/app.py) as a single web service.
+# To deploy:
+#   1. Install the Railway CLI: `npm i -g @railway/cli`
+#   2. `railway login`
+#   3. `railway init` in this repo (pick "Empty project")
+#   4. Add env vars in the Railway dashboard: OPENAI_API_KEY, COHERE_API_KEY
+#   5. `railway up`
+#
+# Railway reads this file on every deploy. It uses the Dockerfile in
+# the repo root for the build phase, and the `startCommand` below for
+# the runtime phase. The port that Railway injects ($PORT) is honoured.
+
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+startCommand = "uvicorn src.api.app:app --host 0.0.0.0 --port $PORT"
+healthcheckPath = "/health"
+healthcheckTimeout = 120
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 3
+numReplicas = 1
