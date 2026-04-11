@@ -1,0 +1,3203 @@
+[
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::abstract::0",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "Abstract",
+    "page_numbers": [
+      1
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::Abstract::0",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "Abstract",
+    "page_numbers": [
+      1
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::Introduction::0",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "Introduction",
+    "page_numbers": [
+      1,
+      2
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::Introduction::1",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "Introduction",
+    "page_numbers": [
+      1,
+      2
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::Introduction::2",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "Introduction",
+    "page_numbers": [
+      1,
+      2
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::Methods::0",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "Methods",
+    "page_numbers": [
+      2,
+      3,
+      4
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::Methods::1",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "Methods",
+    "page_numbers": [
+      2,
+      3,
+      4
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::Methods::2",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "Methods",
+    "page_numbers": [
+      2,
+      3,
+      4
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::Methods::3",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "Methods",
+    "page_numbers": [
+      2,
+      3,
+      4
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::Experiments::0",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "Experiments",
+    "page_numbers": [
+      4,
+      5
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::Experiments::1",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "Experiments",
+    "page_numbers": [
+      4,
+      5
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::Experiments::2",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "Experiments",
+    "page_numbers": [
+      4,
+      5
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::Results::0",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "Results",
+    "page_numbers": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::Results::1",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "Results",
+    "page_numbers": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::Results::2",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "Results",
+    "page_numbers": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::Results::3",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "Results",
+    "page_numbers": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::Results::4",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "Results",
+    "page_numbers": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::Results::5",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "Results",
+    "page_numbers": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::Results::6",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "Results",
+    "page_numbers": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::Related Work::0",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "Related Work",
+    "page_numbers": [
+      8,
+      9
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::Related Work::1",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "Related Work",
+    "page_numbers": [
+      8,
+      9
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::Discussion::0",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "Discussion",
+    "page_numbers": [
+      9,
+      10
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::Acknowledgments::0",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "Acknowledgments",
+    "page_numbers": [
+      10
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::2020. URL https://arxiv.org/abs/2004.07159.::0",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "2020. URL https://arxiv.org/abs/2004.07159.",
+    "page_numbers": [
+      10,
+      11
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::2020. URL https://arxiv.org/abs/2004.07159.::1",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "2020. URL https://arxiv.org/abs/2004.07159.",
+    "page_numbers": [
+      10,
+      11
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::2020. URL https://arxiv.org/abs/2004.07202.::0",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "2020. URL https://arxiv.org/abs/2004.07202.",
+    "page_numbers": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::2020. URL https://arxiv.org/abs/2004.07202.::1",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "2020. URL https://arxiv.org/abs/2004.07202.",
+    "page_numbers": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::2020. URL https://arxiv.org/abs/2004.07202.::2",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "2020. URL https://arxiv.org/abs/2004.07202.",
+    "page_numbers": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::2020. URL https://arxiv.org/abs/2004.07202.::3",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "2020. URL https://arxiv.org/abs/2004.07202.",
+    "page_numbers": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::2020. URL https://arxiv.org/abs/2004.07202.::4",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "2020. URL https://arxiv.org/abs/2004.07202.",
+    "page_numbers": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::2020. URL https://arxiv.org/abs/2004.07202.::5",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "2020. URL https://arxiv.org/abs/2004.07202.",
+    "page_numbers": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::2020. URL https://arxiv.org/abs/2004.07202.::6",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "2020. URL https://arxiv.org/abs/2004.07202.",
+    "page_numbers": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::2020. URL https://arxiv.org/abs/2004.07202.::7",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "2020. URL https://arxiv.org/abs/2004.07202.",
+    "page_numbers": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::1500000019. URL https://doi.org/10.1561/1500000019.::0",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "1500000019. URL https://doi.org/10.1561/1500000019.",
+    "page_numbers": [
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::2020. URL https://arxiv.org/abs/2004.14366.::0",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "2020. URL https://arxiv.org/abs/2004.14366.",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::2020. URL https://arxiv.org/abs/2004.14366.::1",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "2020. URL https://arxiv.org/abs/2004.14366.",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::2020. URL https://arxiv.org/abs/2004.14366.::2",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "2020. URL https://arxiv.org/abs/2004.14366.",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::2020. URL https://arxiv.org/abs/2004.14366.::3",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "2020. URL https://arxiv.org/abs/2004.14366.",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::2020. URL https://arxiv.org/abs/2004.14366.::4",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "2020. URL https://arxiv.org/abs/2004.14366.",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::appendix of [14]). We report results on both test sets to enable fair comparison to both approaches.::0",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "appendix of [14]). We report results on both test sets to enable fair comparison to both approaches.",
+    "page_numbers": [
+      18,
+      19
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf::appendix of [14]). We report results on both test sets to enable fair comparison to both approaches.::1",
+    "paper_title": "arXiv:2005.11401v4  [cs.CL]  12 Apr 2021",
+    "section_heading": "appendix of [14]). We report results on both test sets to enable fair comparison to both approaches.",
+    "page_numbers": [
+      18,
+      19
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2005.11401.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::abstract::0",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "Abstract",
+    "page_numbers": [
+      1
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::ABSTRACT::0",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "ABSTRACT",
+    "page_numbers": [
+      1
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::INTRODUCTION::0",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "INTRODUCTION",
+    "page_numbers": [
+      1,
+      2,
+      3
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::INTRODUCTION::1",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "INTRODUCTION",
+    "page_numbers": [
+      1,
+      2,
+      3
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::INTRODUCTION::2",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "INTRODUCTION",
+    "page_numbers": [
+      1,
+      2,
+      3
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::INTRODUCTION::3",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "INTRODUCTION",
+    "page_numbers": [
+      1,
+      2,
+      3
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::INTRODUCTION::4",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "INTRODUCTION",
+    "page_numbers": [
+      1,
+      2,
+      3
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::INTRODUCTION::5",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "INTRODUCTION",
+    "page_numbers": [
+      1,
+      2,
+      3
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::experiments showing the potential of ReAct to improve with additional training data. Scaling up::0",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "experiments showing the potential of ReAct to improve with additional training data. Scaling up",
+    "page_numbers": [
+      3,
+      4
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::experiments showing the potential of ReAct to improve with additional training data. Scaling up::1",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "experiments showing the potential of ReAct to improve with additional training data. Scaling up",
+    "page_numbers": [
+      3,
+      4
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::experiments showing the potential of ReAct to improve with additional training data. Scaling up::2",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "experiments showing the potential of ReAct to improve with additional training data. Scaling up",
+    "page_numbers": [
+      3,
+      4
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::METHODS::0",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "METHODS",
+    "page_numbers": [
+      4,
+      5
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::Method::0",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "Method",
+    "page_numbers": [
+      5
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::Method::1",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "Method",
+    "page_numbers": [
+      5
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::RESULTS AND OBSERVATIONS::0",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "RESULTS AND OBSERVATIONS",
+    "page_numbers": [
+      5,
+      6
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::RESULTS AND OBSERVATIONS::1",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "RESULTS AND OBSERVATIONS",
+    "page_numbers": [
+      5,
+      6
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::method on HotpotQA and Fever are ReAct →CoT-SC and CoT-SC →ReAct respectively.::0",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "method on HotpotQA and Fever are ReAct →CoT-SC and CoT-SC →ReAct respectively.",
+    "page_numbers": [
+      6
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::method among the four, with PaLM-8B finetuned ReAct outperforming all PaLM-62B prompting::0",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "method among the four, with PaLM-8B finetuned ReAct outperforming all PaLM-62B prompting",
+    "page_numbers": [
+      6,
+      7
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::Method::0",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "Method",
+    "page_numbers": [
+      7,
+      8
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::Method::1",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "Method",
+    "page_numbers": [
+      7,
+      8
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::Method::0",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "Method",
+    "page_numbers": [
+      8
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::Method::0",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "Method",
+    "page_numbers": [
+      8
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::Results::0",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "Results",
+    "page_numbers": [
+      8
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::Results::1",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "Results",
+    "page_numbers": [
+      8
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::RELATED WORK::0",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "RELATED WORK",
+    "page_numbers": [
+      9
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::RELATED WORK::1",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "RELATED WORK",
+    "page_numbers": [
+      9
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::CONCLUSION::0",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "CONCLUSION",
+    "page_numbers": [
+      9,
+      10
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::2107048. Any opinions, findings, and conclusions or recommendations expressed in this material are::0",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "2107048. Any opinions, findings, and conclusions or recommendations expressed in this material are",
+    "page_numbers": [
+      10
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::experiments using GPT-3 (Brown et al., 2020) in Appendix A.1, and associated GPT-3 ReAct::0",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "experiments using GPT-3 (Brown et al., 2020) in Appendix A.1, and associated GPT-3 ReAct",
+    "page_numbers": [
+      10
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::2020. URL https://arxiv.org/abs/2012.05672.::0",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "2020. URL https://arxiv.org/abs/2012.05672.",
+    "page_numbers": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::2020. URL https://arxiv.org/abs/2012.05672.::1",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "2020. URL https://arxiv.org/abs/2012.05672.",
+    "page_numbers": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::2020. URL https://arxiv.org/abs/2012.05672.::2",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "2020. URL https://arxiv.org/abs/2012.05672.",
+    "page_numbers": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::2020. URL https://arxiv.org/abs/2012.05672.::3",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "2020. URL https://arxiv.org/abs/2012.05672.",
+    "page_numbers": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::2020. URL https://arxiv.org/abs/2012.05672.::4",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "2020. URL https://arxiv.org/abs/2012.05672.",
+    "page_numbers": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::2020. URL https://arxiv.org/abs/2012.05672.::5",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "2020. URL https://arxiv.org/abs/2012.05672.",
+    "page_numbers": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::2020. URL https://arxiv.org/abs/2012.05672.::6",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "2020. URL https://arxiv.org/abs/2012.05672.",
+    "page_numbers": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::2020. URL https://arxiv.org/abs/2012.05672.::7",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "2020. URL https://arxiv.org/abs/2012.05672.",
+    "page_numbers": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::2020. URL https://arxiv.org/abs/2012.05672.::8",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "2020. URL https://arxiv.org/abs/2012.05672.",
+    "page_numbers": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::2020. URL https://arxiv.org/abs/2012.05672.::9",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "2020. URL https://arxiv.org/abs/2012.05672.",
+    "page_numbers": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::2020. URL https://arxiv.org/abs/2012.05672.::10",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "2020. URL https://arxiv.org/abs/2012.05672.",
+    "page_numbers": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::2020. URL https://arxiv.org/abs/2012.05672.::11",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "2020. URL https://arxiv.org/abs/2012.05672.",
+    "page_numbers": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::EXPERIMENT DETAILS::0",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "EXPERIMENT DETAILS",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::EXPERIMENT DETAILS::1",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "EXPERIMENT DETAILS",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::EXPERIMENT DETAILS::2",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "EXPERIMENT DETAILS",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::EXPERIMENT DETAILS::3",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "EXPERIMENT DETAILS",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::EXPERIMENT DETAILS::4",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "EXPERIMENT DETAILS",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::EXPERIMENT DETAILS::5",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "EXPERIMENT DETAILS",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::EXPERIMENT DETAILS::6",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "EXPERIMENT DETAILS",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::EXPERIMENT DETAILS::7",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "EXPERIMENT DETAILS",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::EXPERIMENT DETAILS::8",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "EXPERIMENT DETAILS",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::EXPERIMENT DETAILS::9",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "EXPERIMENT DETAILS",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::EXPERIMENT DETAILS::10",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "EXPERIMENT DETAILS",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::EXPERIMENT DETAILS::11",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "EXPERIMENT DETAILS",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::EXPERIMENT DETAILS::12",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "EXPERIMENT DETAILS",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::EXPERIMENT DETAILS::13",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "EXPERIMENT DETAILS",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::EXPERIMENT DETAILS::14",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "EXPERIMENT DETAILS",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::EXPERIMENT DETAILS::15",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "EXPERIMENT DETAILS",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::EXPERIMENT DETAILS::16",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "EXPERIMENT DETAILS",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::EXPERIMENT DETAILS::17",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "EXPERIMENT DETAILS",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::EXPERIMENT DETAILS::18",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "EXPERIMENT DETAILS",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::EXPERIMENT DETAILS::19",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "EXPERIMENT DETAILS",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::EXPERIMENT DETAILS::20",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "EXPERIMENT DETAILS",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::EXPERIMENT DETAILS::21",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "EXPERIMENT DETAILS",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::EXPERIMENT DETAILS::22",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "EXPERIMENT DETAILS",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::EXPERIMENT DETAILS::23",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "EXPERIMENT DETAILS",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::EXPERIMENT DETAILS::24",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "EXPERIMENT DETAILS",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::EXPERIMENT DETAILS::25",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "EXPERIMENT DETAILS",
+    "page_numbers": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::0.42 Ounce (Pack of 100)::0",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "0.42 Ounce (Pack of 100)",
+    "page_numbers": [
+      31,
+      32,
+      33
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::0.42 Ounce (Pack of 100)::1",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "0.42 Ounce (Pack of 100)",
+    "page_numbers": [
+      31,
+      32,
+      33
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::0.42 Ounce (Pack of 100)::2",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "0.42 Ounce (Pack of 100)",
+    "page_numbers": [
+      31,
+      32,
+      33
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf::0.42 Ounce (Pack of 100)::3",
+    "paper_title": "arXiv:2210.03629v3  [cs.CL]  10 Mar 2023",
+    "section_heading": "0.42 Ounce (Pack of 100)",
+    "page_numbers": [
+      31,
+      32,
+      33
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2210.03629.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf::abstract::0",
+    "paper_title": "arXiv:2310.06825v1  [cs.CL]  10 Oct 2023",
+    "section_heading": "Abstract",
+    "page_numbers": [
+      1
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf::Abstract::0",
+    "paper_title": "arXiv:2310.06825v1  [cs.CL]  10 Oct 2023",
+    "section_heading": "Abstract",
+    "page_numbers": [
+      1
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf::Introduction::0",
+    "paper_title": "arXiv:2310.06825v1  [cs.CL]  10 Oct 2023",
+    "section_heading": "Introduction",
+    "page_numbers": [
+      1,
+      2,
+      3
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf::Introduction::1",
+    "paper_title": "arXiv:2310.06825v1  [cs.CL]  10 Oct 2023",
+    "section_heading": "Introduction",
+    "page_numbers": [
+      1,
+      2,
+      3
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf::Introduction::2",
+    "paper_title": "arXiv:2310.06825v1  [cs.CL]  10 Oct 2023",
+    "section_heading": "Introduction",
+    "page_numbers": [
+      1,
+      2,
+      3
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf::Introduction::3",
+    "paper_title": "arXiv:2310.06825v1  [cs.CL]  10 Oct 2023",
+    "section_heading": "Introduction",
+    "page_numbers": [
+      1,
+      2,
+      3
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf::Results::0",
+    "paper_title": "arXiv:2310.06825v1  [cs.CL]  10 Oct 2023",
+    "section_heading": "Results",
+    "page_numbers": [
+      3,
+      4
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf::Results::1",
+    "paper_title": "arXiv:2310.06825v1  [cs.CL]  10 Oct 2023",
+    "section_heading": "Results",
+    "page_numbers": [
+      3,
+      4
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf::Evaluation Differences. On some benchmarks, there are some differences between our evaluation::0",
+    "paper_title": "arXiv:2310.06825v1  [cs.CL]  10 Oct 2023",
+    "section_heading": "Evaluation Differences. On some benchmarks, there are some differences between our evaluation",
+    "page_numbers": [
+      4,
+      5,
+      6
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf::Evaluation Differences. On some benchmarks, there are some differences between our evaluation::1",
+    "paper_title": "arXiv:2310.06825v1  [cs.CL]  10 Oct 2023",
+    "section_heading": "Evaluation Differences. On some benchmarks, there are some differences between our evaluation",
+    "page_numbers": [
+      4,
+      5,
+      6
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf::Evaluation Differences. On some benchmarks, there are some differences between our evaluation::2",
+    "paper_title": "arXiv:2310.06825v1  [cs.CL]  10 Oct 2023",
+    "section_heading": "Evaluation Differences. On some benchmarks, there are some differences between our evaluation",
+    "page_numbers": [
+      4,
+      5,
+      6
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf::Evaluation Differences. On some benchmarks, there are some differences between our evaluation::3",
+    "paper_title": "arXiv:2310.06825v1  [cs.CL]  10 Oct 2023",
+    "section_heading": "Evaluation Differences. On some benchmarks, there are some differences between our evaluation",
+    "page_numbers": [
+      4,
+      5,
+      6
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf::Conclusion::0",
+    "paper_title": "arXiv:2310.06825v1  [cs.CL]  10 Oct 2023",
+    "section_heading": "Conclusion",
+    "page_numbers": [
+      6
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf::Acknowledgements::0",
+    "paper_title": "arXiv:2310.06825v1  [cs.CL]  10 Oct 2023",
+    "section_heading": "Acknowledgements",
+    "page_numbers": [
+      6,
+      7
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2310.06825.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::abstract::0",
+    "paper_title": "L",
+    "section_heading": "Abstract",
+    "page_numbers": [
+      1
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::approach to answering may vary depending on task-specific::0",
+    "paper_title": "L",
+    "section_heading": "approach to answering may vary depending on task-specific",
+    "page_numbers": [
+      3
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::methods to streamline the retrieval process [8].::0",
+    "paper_title": "L",
+    "section_heading": "methods to streamline the retrieval process [8].",
+    "page_numbers": [
+      3,
+      4
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::methods in post-retrieval process include rerank chunks and::0",
+    "paper_title": "L",
+    "section_heading": "methods in post-retrieval process include rerank chunks and",
+    "page_numbers": [
+      4,
+      5
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::methods in post-retrieval process include rerank chunks and::1",
+    "paper_title": "L",
+    "section_heading": "methods in post-retrieval process include rerank chunks and",
+    "page_numbers": [
+      4,
+      5
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::methods in post-retrieval process include rerank chunks and::2",
+    "paper_title": "L",
+    "section_heading": "methods in post-retrieval process include rerank chunks and",
+    "page_numbers": [
+      4,
+      5
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::methods for LLMs, RAG is often compared with Fine-tuning::0",
+    "paper_title": "L",
+    "section_heading": "methods for LLMs, RAG is often compared with Fine-tuning",
+    "page_numbers": [
+      5,
+      6
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::methods for LLMs, RAG is often compared with Fine-tuning::1",
+    "paper_title": "L",
+    "section_heading": "methods for LLMs, RAG is often compared with Fine-tuning",
+    "page_numbers": [
+      5,
+      6
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::Method::0",
+    "paper_title": "L",
+    "section_heading": "Method",
+    "page_numbers": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::Method::1",
+    "paper_title": "L",
+    "section_heading": "Method",
+    "page_numbers": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::Method::2",
+    "paper_title": "L",
+    "section_heading": "Method",
+    "page_numbers": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::Method::3",
+    "paper_title": "L",
+    "section_heading": "Method",
+    "page_numbers": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::Method::4",
+    "paper_title": "L",
+    "section_heading": "Method",
+    "page_numbers": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::Method::5",
+    "paper_title": "L",
+    "section_heading": "Method",
+    "page_numbers": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::Method::6",
+    "paper_title": "L",
+    "section_heading": "Method",
+    "page_numbers": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::Method::7",
+    "paper_title": "L",
+    "section_heading": "Method",
+    "page_numbers": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::Method::8",
+    "paper_title": "L",
+    "section_heading": "Method",
+    "page_numbers": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::approach can also be employed, combining both semantic and::0",
+    "paper_title": "L",
+    "section_heading": "approach can also be employed, combining both semantic and",
+    "page_numbers": [
+      9,
+      10
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::approach can also be employed, combining both semantic and::1",
+    "paper_title": "L",
+    "section_heading": "approach can also be employed, combining both semantic and",
+    "page_numbers": [
+      9,
+      10
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::approach can also be employed, combining both semantic and::2",
+    "paper_title": "L",
+    "section_heading": "approach can also be employed, combining both semantic and",
+    "page_numbers": [
+      9,
+      10
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::approach can also be employed, combining both semantic and::3",
+    "paper_title": "L",
+    "section_heading": "approach can also be employed, combining both semantic and",
+    "page_numbers": [
+      9,
+      10
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::approach involves having the LLM evaluate the retrieved::0",
+    "paper_title": "L",
+    "section_heading": "approach involves having the LLM evaluate the retrieved",
+    "page_numbers": [
+      10,
+      11,
+      12,
+      13
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::approach involves having the LLM evaluate the retrieved::1",
+    "paper_title": "L",
+    "section_heading": "approach involves having the LLM evaluate the retrieved",
+    "page_numbers": [
+      10,
+      11,
+      12,
+      13
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::approach involves having the LLM evaluate the retrieved::2",
+    "paper_title": "L",
+    "section_heading": "approach involves having the LLM evaluate the retrieved",
+    "page_numbers": [
+      10,
+      11,
+      12,
+      13
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::approach involves having the LLM evaluate the retrieved::3",
+    "paper_title": "L",
+    "section_heading": "approach involves having the LLM evaluate the retrieved",
+    "page_numbers": [
+      10,
+      11,
+      12,
+      13
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::approach involves having the LLM evaluate the retrieved::4",
+    "paper_title": "L",
+    "section_heading": "approach involves having the LLM evaluate the retrieved",
+    "page_numbers": [
+      10,
+      11,
+      12,
+      13
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::approach involves having the LLM evaluate the retrieved::5",
+    "paper_title": "L",
+    "section_heading": "approach involves having the LLM evaluate the retrieved",
+    "page_numbers": [
+      10,
+      11,
+      12,
+      13
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::Method::0",
+    "paper_title": "L",
+    "section_heading": "Method",
+    "page_numbers": [
+      13,
+      14
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::Method::1",
+    "paper_title": "L",
+    "section_heading": "Method",
+    "page_numbers": [
+      13,
+      14
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::Method::2",
+    "paper_title": "L",
+    "section_heading": "Method",
+    "page_numbers": [
+      13,
+      14
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::Method::3",
+    "paper_title": "L",
+    "section_heading": "Method",
+    "page_numbers": [
+      13,
+      14
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::references for LLMs to help users verify the generated an-::0",
+    "paper_title": "L",
+    "section_heading": "references for LLMs to help users verify the generated an-",
+    "page_numbers": [
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::Evaluation Aspects::0",
+    "paper_title": "L",
+    "section_heading": "Evaluation Aspects",
+    "page_numbers": [
+      15,
+      16
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::Evaluation Aspects::1",
+    "paper_title": "L",
+    "section_heading": "Evaluation Aspects",
+    "page_numbers": [
+      15,
+      16
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::Evaluation Aspects::2",
+    "paper_title": "L",
+    "section_heading": "Evaluation Aspects",
+    "page_numbers": [
+      15,
+      16
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf::method [106] first extracts facts pertinent to the input query::0",
+    "paper_title": "L",
+    "section_heading": "method [106] first extracts facts pertinent to the input query",
+    "page_numbers": [
+      16,
+      17
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2312.10997.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::abstract::0",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Abstract",
+    "page_numbers": [
+      1
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Introduction::0",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Introduction",
+    "page_numbers": [
+      1,
+      2,
+      3
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Introduction::1",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Introduction",
+    "page_numbers": [
+      1,
+      2,
+      3
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Introduction::2",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Introduction",
+    "page_numbers": [
+      1,
+      2,
+      3
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::methods or pre-trained LMs, without the need to directly integrate this new data into the LLM. This::0",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "methods or pre-trained LMs, without the need to directly integrate this new data into the LLM. This",
+    "page_numbers": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::methods or pre-trained LMs, without the need to directly integrate this new data into the LLM. This::1",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "methods or pre-trained LMs, without the need to directly integrate this new data into the LLM. This",
+    "page_numbers": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::methods or pre-trained LMs, without the need to directly integrate this new data into the LLM. This::2",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "methods or pre-trained LMs, without the need to directly integrate this new data into the LLM. This",
+    "page_numbers": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::methods or pre-trained LMs, without the need to directly integrate this new data into the LLM. This::3",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "methods or pre-trained LMs, without the need to directly integrate this new data into the LLM. This",
+    "page_numbers": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::methods or pre-trained LMs, without the need to directly integrate this new data into the LLM. This::4",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "methods or pre-trained LMs, without the need to directly integrate this new data into the LLM. This",
+    "page_numbers": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::methods or pre-trained LMs, without the need to directly integrate this new data into the LLM. This::5",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "methods or pre-trained LMs, without the need to directly integrate this new data into the LLM. This",
+    "page_numbers": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::methods or pre-trained LMs, without the need to directly integrate this new data into the LLM. This::6",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "methods or pre-trained LMs, without the need to directly integrate this new data into the LLM. This",
+    "page_numbers": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::methods or pre-trained LMs, without the need to directly integrate this new data into the LLM. This::7",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "methods or pre-trained LMs, without the need to directly integrate this new data into the LLM. This",
+    "page_numbers": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::methods or pre-trained LMs, without the need to directly integrate this new data into the LLM. This::8",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "methods or pre-trained LMs, without the need to directly integrate this new data into the LLM. This",
+    "page_numbers": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::methods or pre-trained LMs, without the need to directly integrate this new data into the LLM. This::9",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "methods or pre-trained LMs, without the need to directly integrate this new data into the LLM. This",
+    "page_numbers": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::methods or pre-trained LMs, without the need to directly integrate this new data into the LLM. This::10",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "methods or pre-trained LMs, without the need to directly integrate this new data into the LLM. This",
+    "page_numbers": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::methods involve generating supplementary content or explanations that are contextually related::0",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "methods involve generating supplementary content or explanations that are contextually related",
+    "page_numbers": [
+      9
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::approach boosts model performance without depending on external memory resources.::0",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "approach boosts model performance without depending on external memory resources.",
+    "page_numbers": [
+      9,
+      10,
+      11
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::approach boosts model performance without depending on external memory resources.::1",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "approach boosts model performance without depending on external memory resources.",
+    "page_numbers": [
+      9,
+      10,
+      11
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::method navigates extensive memory stores, ensuring that the most relevant information is retrieved::0",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "method navigates extensive memory stores, ensuring that the most relevant information is retrieved",
+    "page_numbers": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::method navigates extensive memory stores, ensuring that the most relevant information is retrieved::1",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "method navigates extensive memory stores, ensuring that the most relevant information is retrieved",
+    "page_numbers": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::method navigates extensive memory stores, ensuring that the most relevant information is retrieved::2",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "method navigates extensive memory stores, ensuring that the most relevant information is retrieved",
+    "page_numbers": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::method navigates extensive memory stores, ensuring that the most relevant information is retrieved::3",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "method navigates extensive memory stores, ensuring that the most relevant information is retrieved",
+    "page_numbers": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::method navigates extensive memory stores, ensuring that the most relevant information is retrieved::4",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "method navigates extensive memory stores, ensuring that the most relevant information is retrieved",
+    "page_numbers": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::method navigates extensive memory stores, ensuring that the most relevant information is retrieved::5",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "method navigates extensive memory stores, ensuring that the most relevant information is retrieved",
+    "page_numbers": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::method navigates extensive memory stores, ensuring that the most relevant information is retrieved::6",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "method navigates extensive memory stores, ensuring that the most relevant information is retrieved",
+    "page_numbers": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::method navigates extensive memory stores, ensuring that the most relevant information is retrieved::7",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "method navigates extensive memory stores, ensuring that the most relevant information is retrieved",
+    "page_numbers": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::method navigates extensive memory stores, ensuring that the most relevant information is retrieved::8",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "method navigates extensive memory stores, ensuring that the most relevant information is retrieved",
+    "page_numbers": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::method navigates extensive memory stores, ensuring that the most relevant information is retrieved::9",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "method navigates extensive memory stores, ensuring that the most relevant information is retrieved",
+    "page_numbers": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::method navigates extensive memory stores, ensuring that the most relevant information is retrieved::10",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "method navigates extensive memory stores, ensuring that the most relevant information is retrieved",
+    "page_numbers": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::method navigates extensive memory stores, ensuring that the most relevant information is retrieved::11",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "method navigates extensive memory stores, ensuring that the most relevant information is retrieved",
+    "page_numbers": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::method navigates extensive memory stores, ensuring that the most relevant information is retrieved::12",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "method navigates extensive memory stores, ensuring that the most relevant information is retrieved",
+    "page_numbers": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::method navigates extensive memory stores, ensuring that the most relevant information is retrieved::13",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "method navigates extensive memory stores, ensuring that the most relevant information is retrieved",
+    "page_numbers": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::methods are employed to reorder these documents, prioritizing those most likely to contribute::0",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "methods are employed to reorder these documents, prioritizing those most likely to contribute",
+    "page_numbers": [
+      15,
+      16,
+      17
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::methods are employed to reorder these documents, prioritizing those most likely to contribute::1",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "methods are employed to reorder these documents, prioritizing those most likely to contribute",
+    "page_numbers": [
+      15,
+      16,
+      17
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::methods are employed to reorder these documents, prioritizing those most likely to contribute::2",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "methods are employed to reorder these documents, prioritizing those most likely to contribute",
+    "page_numbers": [
+      15,
+      16,
+      17
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::method works by sampling various reasoning paths and answers, preserving only predictions with::0",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "method works by sampling various reasoning paths and answers, preserving only predictions with",
+    "page_numbers": [
+      17,
+      18
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::method involves first retrieving similar document chunks based on the query and then using a cross-::0",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "method involves first retrieving similar document chunks based on the query and then using a cross-",
+    "page_numbers": [
+      18
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::method involves first retrieving similar document chunks based on the query and then using a cross-::1",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "method involves first retrieving similar document chunks based on the query and then using a cross-",
+    "page_numbers": [
+      18
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::approach selects the best content through majority voting. Together, these methods demonstrate::0",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "approach selects the best content through majority voting. Together, these methods demonstrate",
+    "page_numbers": [
+      18,
+      19
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::approach selects the best content through majority voting. Together, these methods demonstrate::1",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "approach selects the best content through majority voting. Together, these methods demonstrate",
+    "page_numbers": [
+      18,
+      19
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Evaluation in RAG::0",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Evaluation in RAG",
+    "page_numbers": [
+      19,
+      20
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods::0",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods",
+    "page_numbers": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods::1",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods",
+    "page_numbers": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods::2",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods",
+    "page_numbers": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods::3",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods",
+    "page_numbers": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods::4",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods",
+    "page_numbers": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods::5",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods",
+    "page_numbers": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods::6",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods",
+    "page_numbers": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods::7",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods",
+    "page_numbers": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods::8",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods",
+    "page_numbers": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods::9",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods",
+    "page_numbers": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods::10",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods",
+    "page_numbers": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods::11",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods",
+    "page_numbers": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods::12",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods",
+    "page_numbers": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods::13",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods",
+    "page_numbers": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods::14",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods",
+    "page_numbers": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods::15",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods",
+    "page_numbers": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods::16",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods",
+    "page_numbers": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods::17",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods",
+    "page_numbers": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::methods and hybrid search strategies could offer trade-offs that maximize both retrieval precision::0",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "methods and hybrid search strategies could offer trade-offs that maximize both retrieval precision",
+    "page_numbers": [
+      27
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Conclusions::0",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Conclusions",
+    "page_numbers": [
+      27
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::evaluation methods, this study illuminates the path for future research. It identifies crucial areas::0",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "evaluation methods, this study illuminates the path for future research. It identifies crucial areas",
+    "page_numbers": [
+      27,
+      28
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods in Natural Language Processing (EMNLP). 6769–6781.::0",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods in Natural Language Processing (EMNLP). 6769–6781.",
+    "page_numbers": [
+      32,
+      33,
+      34,
+      35
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods in Natural Language Processing (EMNLP). 6769–6781.::1",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods in Natural Language Processing (EMNLP). 6769–6781.",
+    "page_numbers": [
+      32,
+      33,
+      34,
+      35
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods in Natural Language Processing (EMNLP). 6769–6781.::2",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods in Natural Language Processing (EMNLP). 6769–6781.",
+    "page_numbers": [
+      32,
+      33,
+      34,
+      35
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods in Natural Language Processing (EMNLP). 6769–6781.::3",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods in Natural Language Processing (EMNLP). 6769–6781.",
+    "page_numbers": [
+      32,
+      33,
+      34,
+      35
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods in Natural Language Processing (EMNLP). 6769–6781.::4",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods in Natural Language Processing (EMNLP). 6769–6781.",
+    "page_numbers": [
+      32,
+      33,
+      34,
+      35
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods in Natural Language Processing (EMNLP). 6769–6781.::5",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods in Natural Language Processing (EMNLP). 6769–6781.",
+    "page_numbers": [
+      32,
+      33,
+      34,
+      35
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods in Natural Language Processing (EMNLP). 6769–6781.::6",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods in Natural Language Processing (EMNLP). 6769–6781.",
+    "page_numbers": [
+      32,
+      33,
+      34,
+      35
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods in Natural Language Processing (EMNLP). 6769–6781.::7",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods in Natural Language Processing (EMNLP). 6769–6781.",
+    "page_numbers": [
+      32,
+      33,
+      34,
+      35
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods in Natural Language Processing (EMNLP). 6769–6781.::8",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods in Natural Language Processing (EMNLP). 6769–6781.",
+    "page_numbers": [
+      32,
+      33,
+      34,
+      35
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods in Natural Language Processing (EMNLP). 6769–6781.::9",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods in Natural Language Processing (EMNLP). 6769–6781.",
+    "page_numbers": [
+      32,
+      33,
+      34,
+      35
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods in Natural Language Processing (EMNLP). 6769–6781.::10",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods in Natural Language Processing (EMNLP). 6769–6781.",
+    "page_numbers": [
+      32,
+      33,
+      34,
+      35
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods in Natural Language Processing (EMNLP). 6769–6781.::11",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods in Natural Language Processing (EMNLP). 6769–6781.",
+    "page_numbers": [
+      32,
+      33,
+      34,
+      35
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods in Natural Language Processing (EMNLP). 6769–6781.::12",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods in Natural Language Processing (EMNLP). 6769–6781.",
+    "page_numbers": [
+      32,
+      33,
+      34,
+      35
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::Methods in Natural Language Processing (EMNLP). 6769–6781.::13",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "Methods in Natural Language Processing (EMNLP). 6769–6781.",
+    "page_numbers": [
+      32,
+      33,
+      34,
+      35
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::2022. Text Embeddings by Weakly-Supervised Contrastive Pre-training. arXiv abs/2212.03533 (2022).::0",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "2022. Text Embeddings by Weakly-Supervised Contrastive Pre-training. arXiv abs/2212.03533 (2022).",
+    "page_numbers": [
+      35,
+      36,
+      37
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::2022. Text Embeddings by Weakly-Supervised Contrastive Pre-training. arXiv abs/2212.03533 (2022).::1",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "2022. Text Embeddings by Weakly-Supervised Contrastive Pre-training. arXiv abs/2212.03533 (2022).",
+    "page_numbers": [
+      35,
+      36,
+      37
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::2022. Text Embeddings by Weakly-Supervised Contrastive Pre-training. arXiv abs/2212.03533 (2022).::2",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "2022. Text Embeddings by Weakly-Supervised Contrastive Pre-training. arXiv abs/2212.03533 (2022).",
+    "page_numbers": [
+      35,
+      36,
+      37
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::2022. Text Embeddings by Weakly-Supervised Contrastive Pre-training. arXiv abs/2212.03533 (2022).::3",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "2022. Text Embeddings by Weakly-Supervised Contrastive Pre-training. arXiv abs/2212.03533 (2022).",
+    "page_numbers": [
+      35,
+      36,
+      37
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::2022. Text Embeddings by Weakly-Supervised Contrastive Pre-training. arXiv abs/2212.03533 (2022).::4",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "2022. Text Embeddings by Weakly-Supervised Contrastive Pre-training. arXiv abs/2212.03533 (2022).",
+    "page_numbers": [
+      35,
+      36,
+      37
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::2022. Text Embeddings by Weakly-Supervised Contrastive Pre-training. arXiv abs/2212.03533 (2022).::5",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "2022. Text Embeddings by Weakly-Supervised Contrastive Pre-training. arXiv abs/2212.03533 (2022).",
+    "page_numbers": [
+      35,
+      36,
+      37
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  },
+  {
+    "chunk_id": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf::2022. Text Embeddings by Weakly-Supervised Contrastive Pre-training. arXiv abs/2212.03533 (2022).::6",
+    "paper_title": "arXiv:2404.10981v2  [cs.IR]  23 Aug 2024",
+    "section_heading": "2022. Text Embeddings by Weakly-Supervised Contrastive Pre-training. arXiv abs/2212.03533 (2022).",
+    "page_numbers": [
+      35,
+      36,
+      37
+    ],
+    "paper_path": "/Users/destiny/Desktop/AI agent Engineer/ai-agent-prep/projects/arxiv-rag/data/raw/2404.10981.pdf"
+  }
+]

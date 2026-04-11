@@ -10,9 +10,11 @@ __pycache__/
 dist/
 build/
 
-# Data (keep structure, ignore large files)
-data/raw/*.pdf
-data/processed/faiss_index/
+# Data
+# Note: data/raw/*.pdf and data/processed/faiss_index/ ARE committed,
+# so Railway / any container build has the corpus + prebuilt index ready on boot.
+# The 5 arXiv PDFs (~9.6MB) and the FAISS index (~2.2MB) are the single source
+# of truth for the demo deployment. Large / ephemeral files are still ignored:
 data/processed/faiss_index_default_backup/
 data/processed/eval_smoke.json
 

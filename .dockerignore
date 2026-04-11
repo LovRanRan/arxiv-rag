@@ -1,0 +1,55 @@
+# .dockerignore — controls what COPY . . sends into the image.
+# Single source of truth for image contents; stricter than .gitignore so
+# the Railway build context stays small and deterministic.
+
+# Version control & editor
+.git/
+.gitignore
+.github/
+.vscode/
+.idea/
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets — Railway injects env vars at runtime
+.env
+.env.*
+
+# Dev-only / evaluation artifacts not needed at runtime
+tests/
+data/processed/eval_results_*.json
+data/processed/eval_smoke.json
+data/processed/chunk_ablation.json
+data/processed/faiss_index_default_backup/
+scripts/run_eval.py
+scripts/run_eval_chunk.py
+scripts/run_chunk_ablation.py
+scripts/run_retrieval_test.py
+scripts/run_rerank_test.py
+scripts/run_e2e_test.py
+
+# Docs not needed in the container (repo still has them on GitHub)
+README.md
+docs/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Keep:
+#   data/raw/*.pdf              (5 arXiv PDFs, used by ingestion if ever triggered)
+#   data/processed/faiss_index/ (prebuilt index loaded by RAGPipeline.from_saved)
+#   data/processed/chunks.json  (part of faiss_index/)
+#   data/eval/eval_dataset.json (tiny, harmless)
+#   src/, configs/, pyproject.toml, Dockerfile, railway.toml
