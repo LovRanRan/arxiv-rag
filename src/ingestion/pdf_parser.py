@@ -344,8 +344,8 @@ class PDFParser:
                 return True
 
         # Pattern 3: Large/bold font
-        if block["font_size"] >= self.heading_font_size_threshold and block["is_bold"]:
-            if len(text) < 60:
-                return True
-
-        return False
+        return (
+            block["font_size"] >= self.heading_font_size_threshold
+            and block["is_bold"]
+            and len(text) < 60
+        )

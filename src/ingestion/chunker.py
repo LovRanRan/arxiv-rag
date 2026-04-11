@@ -5,8 +5,8 @@ respecting section and paragraph boundaries to preserve context.
 Each chunk carries metadata about its origin (paper, section, page).
 """
 
+from collections.abc import Sequence
 from dataclasses import dataclass, field
-from typing import Sequence
 
 import tiktoken
 from loguru import logger

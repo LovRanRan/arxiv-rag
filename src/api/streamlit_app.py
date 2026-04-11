@@ -12,8 +12,8 @@ PROJECT_ROOT = Path(__file__).parent.parent.parent
 sys.path.insert(0, str(PROJECT_ROOT))
 
 import streamlit as st
-from src.generation.rag_pipeline import RAGPipeline
 
+from src.generation.rag_pipeline import RAGPipeline
 
 st.set_page_config(
     page_title="ArXiv RAG",

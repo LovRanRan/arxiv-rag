@@ -7,14 +7,12 @@ Endpoints:
 """
 
 from contextlib import asynccontextmanager
-from typing import Optional
 
 from fastapi import FastAPI, HTTPException
-from pydantic import BaseModel, Field
 from loguru import logger
+from pydantic import BaseModel, Field
 
 from src.generation.rag_pipeline import RAGPipeline
-
 
 # Global pipeline instance
 _pipeline: RAGPipeline | None = None
@@ -103,7 +101,7 @@ async def query(request: QueryRequest):
         )
     except Exception as e:
         logger.error(f"Query failed: {e}")
-        raise HTTPException(status_code=500, detail=str(e))
+        raise HTTPException(status_code=500, detail=str(e)) from e
 
 
 @app.get("/health", response_model=HealthResponse)

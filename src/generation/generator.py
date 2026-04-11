@@ -5,11 +5,10 @@ grounded in the retrieved context, with inline citations
 linking back to specific papers and sections.
 """
 
-from openai import OpenAI
 from loguru import logger
+from openai import OpenAI
 
 from configs.settings import settings
-
 
 SYSTEM_PROMPT = """You are an expert AI research assistant. Answer the user's question based ONLY on the provided context from arXiv papers.
 

@@ -6,10 +6,9 @@ into a single callable pipeline.
 
 from loguru import logger
 
+from src.generation.generator import RAGGenerator
 from src.retrieval.hybrid_retriever import HybridRetriever
 from src.retrieval.reranker import CohereReranker
-from src.generation.generator import RAGGenerator
-from configs.settings import settings
 
 
 class RAGPipeline:

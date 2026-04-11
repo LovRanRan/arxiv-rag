@@ -25,7 +25,6 @@ from openai import OpenAI
 
 from configs.settings import PROCESSED_DATA_DIR, PROJECT_ROOT, settings
 
-
 # ---------------------------------------------------------------------------
 # Dataset loading
 # ---------------------------------------------------------------------------

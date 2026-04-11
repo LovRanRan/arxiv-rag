@@ -6,12 +6,10 @@ and exact keyword matching.
 """
 
 from loguru import logger
-import numpy as np
 
-from configs.settings import settings
+from src.retrieval.bm25_retriever import BM25Retriever
 from src.retrieval.embedder import EmbeddingPipeline
 from src.retrieval.vector_store import FAISSVectorStore
-from src.retrieval.bm25_retriever import BM25Retriever
 
 
 class HybridRetriever:

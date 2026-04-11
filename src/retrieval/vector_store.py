@@ -13,7 +13,7 @@ import faiss
 import numpy as np
 from loguru import logger
 
-from configs.settings import settings, PROCESSED_DATA_DIR
+from configs.settings import settings
 from src.ingestion.chunker import Chunk
 
 
@@ -119,7 +119,7 @@ class FAISSVectorStore:
         indices = indices[0]
 
         results = []
-        for rank, (idx, score) in enumerate(zip(indices, scores)):
+        for _rank, (idx, score) in enumerate(zip(indices, scores, strict=False)):
             if idx == -1:  # FAISS returns -1 for padding
                 continue
 

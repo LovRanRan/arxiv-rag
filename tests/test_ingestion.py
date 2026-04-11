@@ -9,10 +9,9 @@ import pytest
 PROJECT_ROOT = Path(__file__).parent.parent
 sys.path.insert(0, str(PROJECT_ROOT))
 
-from src.ingestion.pdf_parser import PDFParser, ParsedPaper
-from src.ingestion.chunker import RecursiveTokenChunker, Chunk
 from configs.settings import RAW_DATA_DIR
-
+from src.ingestion.chunker import Chunk, RecursiveTokenChunker
+from src.ingestion.pdf_parser import ParsedPaper, PDFParser
 
 # ── PDF Parser Tests ──────────────────────────────────────────
 

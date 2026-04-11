@@ -6,7 +6,7 @@ rate limiting, progress tracking, and error handling.
 """
 
 import time
-from typing import Sequence
+from collections.abc import Sequence
 
 import numpy as np
 from loguru import logger
