@@ -24,6 +24,15 @@ st.set_page_config(
 st.title("📚 ArXiv Research Assistant")
 st.markdown("Ask questions about AI research papers. Powered by hybrid retrieval + reranking.")
 
+# Session state init — must happen before the text_input reads from it
+if "query_text" not in st.session_state:
+    st.session_state.query_text = ""
+
+
+def _set_query(q: str) -> None:
+    """Callback used by example-question buttons to populate the text input."""
+    st.session_state.query_text = q
+
 
 @st.cache_resource
 def load_pipeline():
@@ -42,10 +51,11 @@ with st.sidebar:
     st.write(f"Vector store: {pipeline.retriever.dense_store.size} chunks")
     st.write(f"LLM: {pipeline.generator.model}")
 
-# Main query interface
+# Main query interface — bound to st.session_state.query_text via key
 query = st.text_input(
     "🔍 Ask a question",
     placeholder="e.g., What is the difference between RAG-Sequence and RAG-Token?",
+    key="query_text",
 )
 
 if query:
@@ -76,13 +86,13 @@ if query:
 # Example queries
 st.markdown("---")
 st.markdown("### Example Questions")
+st.caption("Click any example to populate the box above — it will run automatically.")
 examples = [
     "What is Retrieval-Augmented Generation (RAG)?",
-    "How does Self-RAG use critic tokens?",
-    "What is the ReAct framework?",
-    "How does Adaptive-RAG classify query complexity?",
-    "What are the differences between Naive RAG and Advanced RAG?",
+    "How does the ReAct framework interleave reasoning and acting?",
+    "What is sliding window attention in Mistral 7B?",
+    "What are the differences between Naive RAG, Advanced RAG, and Modular RAG?",
+    "How does Reciprocal Rank Fusion combine dense and sparse retrieval?",
 ]
-for ex in examples:
-    if st.button(ex, key=ex):
-        st.rerun()
+for i, ex in enumerate(examples):
+    st.button(ex, key=f"ex_{i}", on_click=_set_query, args=(ex,))
