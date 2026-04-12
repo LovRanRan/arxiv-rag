@@ -2,7 +2,19 @@
 
 A production-grade RAG system for querying arXiv research papers, featuring hybrid retrieval (dense FAISS + BM25), Cohere cross-encoder reranking, automated LLM-as-judge evaluation on a 50-query benchmark, and a full deployment pipeline (Docker + Railway + GitHub Actions CI).
 
-**Live repo:** https://github.com/LovRanRan/arxiv-rag
+**🌐 Live demo (FastAPI on Railway):** https://ravishing-alignment-production.up.railway.app
+**📦 Repo:** https://github.com/LovRanRan/arxiv-rag
+
+Try it:
+```bash
+# Health check
+curl https://ravishing-alignment-production.up.railway.app/health
+
+# Ask a question
+curl -X POST https://ravishing-alignment-production.up.railway.app/query \
+  -H "Content-Type: application/json" \
+  -d '{"question":"What is Retrieval-Augmented Generation?","top_k":5,"mode":"hybrid"}'
+```
 
 ---
 
