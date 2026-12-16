@@ -9,7 +9,7 @@ description = "Production RAG system for arXiv research papers with hybrid retri
 readme = "README.md"
 requires-python = ">=3.11"
 license = {text = "MIT"}
-authors = [{name = "Haichuan Zhou", email = "13812764054zhc@gmail.com"}]
+authors = [{name = "David Zhou", email = "13812764054zhc@gmail.com"}]
 
 dependencies = [
     # PDF Processing
